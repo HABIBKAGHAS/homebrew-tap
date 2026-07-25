@@ -7,7 +7,7 @@ cask "terminal-cards" do
   desc "Native macOS Claude Code session manager"
   homepage "https://github.com/HABIBKAGHAS/Terminal-Manager"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "TerminalCards.app"
 
